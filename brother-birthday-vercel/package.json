@@ -1,0 +1,10 @@
+{
+  "name": "brother-birthday-goat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive G.O.A.T. birthday celebration website with cake cutting and Diljit Dosanjh music",
+  "scripts": {
+    "dev": "npx serve .",
+    "deploy": "npx vercel --prod"
+  }
+}
